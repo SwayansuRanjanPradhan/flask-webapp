@@ -1,0 +1,8 @@
+services:
+  -type: web
+  name: Deployment_Flask
+  env: python
+  plan: free
+  buildCommand: pip install -r requirements.txt
+  startCommand: python app.py
+  pythonVersion: "3.13.11"
